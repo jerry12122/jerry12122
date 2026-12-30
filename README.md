@@ -1,17 +1,23 @@
-<h1 align="center">Hi 👋, I'm Jerry Liu</h1>
-<h3 align="center">A software engineer from Taiwan</h3>
+# Hi, I'm Jerry Liu
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=jerry12122&label=Profile%20views&color=0e75b6&style=flat" alt="jerry12122" /> </p>
+Backend engineer from Taiwan. I build systems that glue tools together
+into something I actually use every day — mostly self-hosted, mostly Go.
 
-- 🔭 I’m currently building
-  - [**MiniApp**](https://github.com/jerry12122/Claude-Code-Mini-App) — a self-hosted console for running and supervising multiple coding agents (Go)
-  - [**ZapCast**](https://github.com/jerry12122/ZapCast) — one-click screen casting over your local network (Rust)
-  - [**TailRemote Client**](https://github.com/jerry12122/tailremote-client) — a desktop client for managing multiple TailRemote hosts (Tauri + Rust)
+**Day job:** backend for regulated gaming systems (protocols, certification, tooling)
+**Off hours:** AI agent infrastructure and homelab automation
 
-- 🌱 I’m currently learning **DevOps and Site Reliability Engineering**
+### Currently building
 
-- 📝 I regularly write articles on [https://jerry12122.github.io/](https://jerry12122.github.io/)
+- **MiniApp** — self-hosted console for running and supervising multiple coding agents (Go)
+- **Eve** — personal AI assistant on Telegram: memory, scheduling, tool permissions, sub-agents
+- **ZapCast** — one-click screen casting over your local network (Rust)
+- **TailRemote Client** — desktop client for managing multiple TailRemote hosts (Tauri + Rust)
 
-<h3 align="left">Support:</h3>
-<p><a href="https://www.buymeacoffee.com/Jerry12122"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="Jerry12122" /></a></p><br><br>
+### Stack
 
+Go · Python · PostgreSQL · Redis · NATS · gRPC · Docker · Linux · Electron/Wails
+
+### Elsewhere
+
+- Blog: https://jerry12122.github.io/
+- Currently finishing a master's in CS at NTUST

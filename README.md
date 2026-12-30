@@ -3,6 +3,11 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=jerry12122&label=Profile%20views&color=0e75b6&style=flat" alt="jerry12122" /> </p>
 
+- 🔭 I’m currently building
+  - [**MiniApp**](https://github.com/jerry12122/Claude-Code-Mini-App) — a self-hosted console for running and supervising multiple coding agents (Go)
+  - [**ZapCast**](https://github.com/jerry12122/ZapCast) — one-click screen casting over your local network (Rust)
+  - [**TailRemote Client**](https://github.com/jerry12122/tailremote-client) — a desktop client for managing multiple TailRemote hosts (Tauri + Rust)
+
 - 🌱 I’m currently learning **DevOps and Site Reliability Engineering**
 
 - 📝 I regularly write articles on [https://jerry12122.github.io/](https://jerry12122.github.io/)
